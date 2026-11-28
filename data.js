@@ -1937,6 +1937,137 @@ const CONTENT = {
           }
         ]
       }
+    },
+    {
+      "number": 16,
+      "title": "Gdzie mieszkasz?",
+      "subtitle": "Where do you live?",
+      "sections": {
+        "grammar": [
+          "<div class=\"panel full\"><h3>The four verb groups — summary (四类动词汇总)</h3>\n<div class=\"tblwrap\"><table class=\"nosay\"><tr><th>Group</th><th>Infinitive</th><th>ja / ty / oni</th><th>Examples</th><th>Seen in</th></tr>\n<tr><td class=\"lbl\">(1)</td><td>-ać</td><td class=\"red\">-am, -asz, -ają</td><td>biegać, czytać, mieszkać</td><td>ch.12–13</td></tr>\n<tr><td class=\"lbl\">(1) special</td><td>-ować</td><td class=\"red\">-uję, -ujesz, -ują</td><td>gotować, malować, interesować się</td><td>ch.11–12</td></tr>\n<tr><td class=\"lbl\">(2)</td><td>-ić / -yć</td><td class=\"red\">-(i)ę, -i/ysz, -(i)ą</td><td>lubić, robić, uczyć się</td><td>ch.13</td></tr>\n<tr><td class=\"lbl\">(3)</td><td>-eć</td><td class=\"red\">-em, -esz, -eją / -edzą</td><td>rozumieć, umieć, wiedzieć</td><td>ch.14</td></tr>\n<tr><td class=\"lbl\">(3) special</td><td>jeść</td><td class=\"red\">jem, jesz, jedzą</td><td>jeść</td><td>ch.14</td></tr>\n<tr><td class=\"lbl\">(4)</td><td>other -ć / -c</td><td class=\"red\">-ę, -esz, -ą</td><td>pisać, myć się, móc, iść, brać</td><td>ch.15</td></tr></table></div>\n<div class=\"ex\"><b>(1)</b> biegać (跑步): ja biegam, ty biegasz, on biega, my biegamy, wy biegacie, oni biegają<br>gotować (煮，烹饪): ja gotuję, ty gotujesz, on gotuje, my gotujemy, wy gotujecie, oni gotują<br><b>(2)</b> lubić (喜欢): ja lubię, ty lubisz, on lubi, my lubimy, wy lubicie, oni lubią<br>uczyć się (学习): ja uczę się, ty uczysz się, on uczy się, my uczymy się, wy uczycie się, oni uczą się<br><b>(3)</b> rozumieć (明白，理解): ja rozumiem, ty rozumiesz, on rozumie, my rozumiemy, wy rozumiecie, oni rozumieją<br>jeść (吃): ja jem, ty jesz, on je, my jemy, wy jecie, oni jedzą<br><b>(4)</b> pisać (写): ja piszę, ty piszesz, on pisze, my piszemy, wy piszecie, oni piszą<br>myć się (清洗，洗脸): ja myję się, ty myjesz się, on myje się, my myjemy się, wy myjecie się, oni myją się<br>móc (能): ja mogę, ty możesz, on może, my możemy, wy możecie, oni mogą</div>\n<p class=\"note\">Group 4 is the catch-all: <b>pisać</b> ends in -ać but conjugates like group 4 (s → sz: piszę), so always check the ja form, not just the infinitive. Slide fixes: the special ending is <b>-ować</b> (not \"-oać\"); rozumieć means 明白/理解 (not 跑步); ty <b>rozumiesz</b> (not \"roumiesz\"); móc has an ó.</p>\n</div>",
+          "<div class=\"panel full\"><h3>Gdzie mieszkasz? — preposition w (在……)</h3>\n<div class=\"tblwrap\"><table class=\"conj\"><tr><th></th><th>mieszkać</th></tr>\n<tr><td class=\"lbl\">ja</td><td>mieszk<span class=\"red\">am</span></td></tr>\n<tr><td class=\"lbl\">ty</td><td>mieszk<span class=\"red\">asz</span></td></tr>\n<tr><td class=\"lbl\">on/ona/ono</td><td>mieszk<span class=\"red\">a</span></td></tr>\n<tr><td class=\"lbl\">my</td><td>mieszk<span class=\"red\">amy</span></td></tr>\n<tr><td class=\"lbl\">wy</td><td>mieszk<span class=\"red\">acie</span></td></tr>\n<tr><td class=\"lbl\">oni/one</td><td>mieszk<span class=\"red\">ają</span></td></tr></table></div>\n<div class=\"ex\"><span class=\"red\">Gdzie mieszkasz?</span> <span class=\"en\">(Where do you live? — gdzie 哪儿 + mieszkasz 你居住)</span><br><span class=\"red\">Mieszkam w Polsce.</span> <span class=\"en\">(I live in Poland. 我住在……)</span></div>\n<p class=\"note\">Polish prepositions usually have several meanings. With a <b>place</b>, w means \"in / at\" (在), and the noun goes into the <b>locative</b> case (miejscownik, 位格) — see below.</p>\n<p class=\"note\">Extra: <b>z</b> (和，跟) + <b>instrumental</b> = \"with\" (ch.9).</p>\n<div class=\"ex\"><span class=\"red\">Z kim mieszkasz?</span> <span class=\"en\">(Who do you live with? 你和谁住在一起？)</span><br><span class=\"red\">Mieszkam z moją mamą.</span> <span class=\"en\">(I live with my mum. moja mama → z moją mamą)</span><br><span class=\"red\">Z kim mieszka twoja mama?</span> <span class=\"en\">(Who does your mum live with?)</span><br><span class=\"red\">Moja mama mieszka ze mną.</span> <span class=\"en\">(My mum lives with me.)</span></div>\n<p class=\"note\">z becomes <b>ze</b> before mną (ja → ze mną) to make it easier to pronounce. Notice the Chinese 「我妈妈和我住在一起」 puts \"and I\" in the subject, but Polish says \"my mum lives with me\".</p>\n</div>",
+          "<div class=\"panel full\"><h3>w + place → locative (位格)</h3>\n<div class=\"tblwrap\"><table><tr><th></th><th>Nominative</th><th>Locative</th><th>中文</th><th>English</th></tr>\n<tr><td class=\"speak\"><button type=\"button\" class=\"speak-btn\" data-speak=\"dom, w domu\" aria-label=\"Play dom\">🔊</button></td><td>dom</td><td>w dom<span class=\"red\">u</span></td><td>在家</td><td><span class=\"en\">at home</span></td></tr>\n<tr><td class=\"speak\"><button type=\"button\" class=\"speak-btn\" data-speak=\"kino, w kinie\" aria-label=\"Play kino\">🔊</button></td><td>kino</td><td>w ki<span class=\"red\">nie</span></td><td>在电影院</td><td><span class=\"en\">at the cinema</span></td></tr>\n<tr><td class=\"speak\"><button type=\"button\" class=\"speak-btn\" data-speak=\"teatr, w teatrze\" aria-label=\"Play teatr\">🔊</button></td><td>teatr</td><td>w teat<span class=\"red\">rze</span></td><td>在剧院</td><td><span class=\"en\">at the theatre</span></td></tr>\n<tr><td class=\"speak\"><button type=\"button\" class=\"speak-btn\" data-speak=\"szkoła, w szkole\" aria-label=\"Play szkoła\">🔊</button></td><td>szkoła</td><td>w szko<span class=\"red\">le</span></td><td>在学校</td><td><span class=\"en\">at school</span></td></tr>\n<tr><td class=\"speak\"><button type=\"button\" class=\"speak-btn\" data-speak=\"szafa, w szafie\" aria-label=\"Play szafa\">🔊</button></td><td>szafa</td><td>w sza<span class=\"red\">fie</span></td><td>在衣柜里</td><td><span class=\"en\">in the wardrobe</span></td></tr>\n<tr><td class=\"speak\"><button type=\"button\" class=\"speak-btn\" data-speak=\"film, w filmie\" aria-label=\"Play film\">🔊</button></td><td>film</td><td>w fil<span class=\"red\">mie</span></td><td>在电影里</td><td><span class=\"en\">in the film</span></td></tr>\n<tr><td class=\"speak\"><button type=\"button\" class=\"speak-btn\" data-speak=\"internet, w internecie\" aria-label=\"Play internet\">🔊</button></td><td>internet</td><td>w interne<span class=\"red\">cie</span></td><td>在网上</td><td><span class=\"en\">on the internet</span></td></tr>\n<tr><td class=\"speak\"><button type=\"button\" class=\"speak-btn\" data-speak=\"blog, w blogu\" aria-label=\"Play blog\">🔊</button></td><td>blog</td><td>w blog<span class=\"red\">u</span></td><td>在博客上</td><td><span class=\"en\">on the blog</span></td></tr>\n<tr><td class=\"speak\"><button type=\"button\" class=\"speak-btn\" data-speak=\"Dania, w Danii\" aria-label=\"Play Dania\">🔊</button></td><td>Dania</td><td>w Dan<span class=\"red\">ii</span></td><td>在丹麦</td><td><span class=\"en\">in Denmark</span></td></tr>\n<tr><td class=\"speak\"><button type=\"button\" class=\"speak-btn\" data-speak=\"Grecja, w Grecji\" aria-label=\"Play Grecja\">🔊</button></td><td>Grecja</td><td>w Grec<span class=\"red\">ji</span></td><td>在希腊</td><td><span class=\"en\">in Greece</span></td></tr>\n<tr><td class=\"speak\"><button type=\"button\" class=\"speak-btn\" data-speak=\"kuchnia, w kuchni\" aria-label=\"Play kuchnia\">🔊</button></td><td>kuchnia</td><td>w kuch<span class=\"red\">ni</span></td><td>在厨房</td><td><span class=\"en\">in the kitchen</span></td></tr>\n<tr><td class=\"speak\"><button type=\"button\" class=\"speak-btn\" data-speak=\"ulica, na ulicy\" aria-label=\"Play ulica\">🔊</button></td><td>ulica</td><td><span class=\"red\">na</span> uli<span class=\"red\">cy</span></td><td>在街上</td><td><span class=\"en\">on the street</span></td></tr>\n<tr><td class=\"speak\"><button type=\"button\" class=\"speak-btn\" data-speak=\"muzeum, w muzeum\" aria-label=\"Play muzeum\">🔊</button></td><td>muzeum</td><td>w muzeum<span class=\"red\"></span></td><td>在博物馆</td><td><span class=\"en\">in the museum</span></td></tr>\n<tr><td class=\"speak\"><button type=\"button\" class=\"speak-btn\" data-speak=\"Monachium, w Monachium\" aria-label=\"Play Monachium\">🔊</button></td><td>Monachium</td><td>w Monachium<span class=\"red\"></span></td><td>在慕尼黑</td><td><span class=\"en\">in Munich</span></td></tr></table></div>\n<p class=\"note\">Some places take <b>na</b> instead of w: <b>na ulicy</b> (on the street). Words ending in <b>-um</b> don't change: w muzeum, w Monachium. \"w blogu\" is from the slide; in everyday Polish <b>na blogu</b> is more common.</p>\n</div>",
+          "<div class=\"panel full\"><h3>Locative endings — the four forms (初级了解)</h3>\n<div class=\"tblwrap\"><table class=\"nosay\"><tr><th>Ending</th><th>When</th><th>Examples</th></tr>\n<tr><td class=\"lbl red\">-e (-ie, -cie, -ze, -le)</td><td>most nouns ending in a hard consonant; the consonant softens: n→nie, m→mie, f→fie, t→cie, r→rze, ł→le</td><td>kinie, filmie, szafie, internecie, teatrze, szkole</td></tr>\n<tr><td class=\"lbl red\">-u</td><td>masc./neut. nouns ending in a soft consonant or in k, g, ch (and a few like dom)</td><td>domu, blogu, akademiku</td></tr>\n<tr><td class=\"lbl red\">-i</td><td>fem. nouns ending in -ia (after a soft consonant)</td><td>Danii, kuchni</td></tr>\n<tr><td class=\"lbl red\">-y</td><td>fem. nouns where -a follows certain consonants (c, cz, sz, rz, ż, dz…)</td><td>ulicy, Grecji (j → -ji)</td></tr></table></div>\n<p class=\"note\">Soft consonants (软辅音): letters with an accent mark (ć, ń, ś, ź…), digraphs (cz, sz, rz…), plus k, g, c, l in this context. Treat this as a first overview — the full locative comes later.</p>\n</div>",
+          "<div class=\"panel full\"><h3>Practice — fill in the right case and preposition (填写正确的格和介词)</h3>\n<div class=\"ex\">A: Gdzie mieszkasz?<br>B: Mieszkam <span class=\"red\">w akademiku</span> (akademik), a ty?<br>A: Nie mieszkam <span class=\"red\">w akademiku</span> (akademik). Mieszkam <span class=\"red\">z siostrą</span> (siostra). Gdzie jest twój akademik?<br>B: <span class=\"red\">Na ulicy A</span> (ulica A).</div>\n<div class=\"ex\">A: Co robisz?<br>B: Gotuję.<br>A: Gdzie?<br>B: <span class=\"red\">W kuchni</span> (kuchnia).</div>\n<p class=\"note\">akademik = student dorm (k → -u) · a ty? = and you? · z + instrumental: siostra → z siostrą · ulica → na ulicy · kuchnia → w kuchni</p>\n</div>"
+        ],
+        "vocab": [
+          {
+            "category": "Core words",
+            "items": [
+              {
+                "pl": "Gdzie mieszkasz?",
+                "en": "Where do you live?"
+              },
+              {
+                "pl": "mieszkać",
+                "en": "to live"
+              },
+              {
+                "pl": "w",
+                "en": "in, at (+ locative)"
+              },
+              {
+                "pl": "na",
+                "en": "on, at (+ locative)"
+              },
+              {
+                "pl": "z / ze",
+                "en": "with (+ instrumental)"
+              },
+              {
+                "pl": "ze mną",
+                "en": "with me"
+              },
+              {
+                "pl": "a ty?",
+                "en": "and you?"
+              }
+            ]
+          },
+          {
+            "category": "Verbs (group review)",
+            "items": [
+              {
+                "pl": "gotować",
+                "en": "to cook"
+              },
+              {
+                "pl": "pisać",
+                "en": "to write"
+              },
+              {
+                "pl": "myć się",
+                "en": "to wash (oneself)"
+              }
+            ]
+          },
+          {
+            "category": "Places (nominative → locative)",
+            "items": [
+              {
+                "pl": "w domu",
+                "en": "at home (dom)"
+              },
+              {
+                "pl": "w kinie",
+                "en": "at the cinema (kino)"
+              },
+              {
+                "pl": "w teatrze",
+                "en": "at the theatre (teatr)"
+              },
+              {
+                "pl": "w szkole",
+                "en": "at school (szkoła)"
+              },
+              {
+                "pl": "w szafie",
+                "en": "in the wardrobe (szafa)"
+              },
+              {
+                "pl": "w filmie",
+                "en": "in the film (film)"
+              },
+              {
+                "pl": "w internecie",
+                "en": "on the internet (internet)"
+              },
+              {
+                "pl": "w blogu",
+                "en": "on the blog (blog)"
+              },
+              {
+                "pl": "w Danii",
+                "en": "in Denmark (Dania)"
+              },
+              {
+                "pl": "w Grecji",
+                "en": "in Greece (Grecja)"
+              },
+              {
+                "pl": "w kuchni",
+                "en": "in the kitchen (kuchnia)"
+              },
+              {
+                "pl": "na ulicy",
+                "en": "on the street (ulica)"
+              },
+              {
+                "pl": "w muzeum",
+                "en": "in the museum (muzeum)"
+              },
+              {
+                "pl": "w Monachium",
+                "en": "in Munich (Monachium)"
+              },
+              {
+                "pl": "w akademiku",
+                "en": "in the dorm (akademik)"
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 };
