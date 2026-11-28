@@ -169,7 +169,7 @@
     });
 
     root.querySelectorAll('.panel table td').forEach(td => {
-      if (td.classList.contains('speak')) return;
+      if (td.classList.contains('speak') || td.closest('table.nosay')) return;
       const text = polishTextOf(td);
       if (!text || text.length > 60) return;
       td.classList.add('say-cell');

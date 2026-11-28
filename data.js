@@ -1762,6 +1762,181 @@ const CONTENT = {
           }
         ]
       }
+    },
+    {
+      "number": 15,
+      "title": "Czy mogę…?",
+      "subtitle": "Can I…?",
+      "sections": {
+        "grammar": [
+          "<div class=\"panel full\"><h3>To go: iść (on foot) vs. jechać (by vehicle)</h3>\n<div class=\"tblwrap\"><table class=\"conj\"><tr><th></th><th>iść</th><th>jechać</th></tr>\n<tr><td class=\"lbl\">ja</td><td>id<span class=\"red\">ę</span></td><td>jad<span class=\"red\">ę</span></td></tr>\n<tr><td class=\"lbl\">ty</td><td>idzi<span class=\"red\">esz</span></td><td>jedzi<span class=\"red\">esz</span></td></tr>\n<tr><td class=\"lbl\">on/ona/ono</td><td>idzi<span class=\"red\">e</span></td><td>jedzi<span class=\"red\">e</span></td></tr>\n<tr><td class=\"lbl\">my</td><td>idzi<span class=\"red\">emy</span></td><td>jedzi<span class=\"red\">emy</span></td></tr>\n<tr><td class=\"lbl\">wy</td><td>idzi<span class=\"red\">ecie</span></td><td>jedzi<span class=\"red\">ecie</span></td></tr>\n<tr><td class=\"lbl\">oni/one</td><td>id<span class=\"red\">ą</span></td><td>jad<span class=\"red\">ą</span></td></tr></table></div>\n<p class=\"note\"><b>iść</b> = to go on foot, walk (步行，去) · <b>jechać</b> = to go by some means of transport (去，交通工具). Both are irregular: the stem changes between ja/oni (id-, jad-) and the other persons (idzi-, jedzi-).</p>\n<div class=\"ex\"><b>iść na spacer</b> — to go for a walk (散步)<br><span class=\"red\">Z kim idziesz na spacer?</span> <span class=\"en\">(Who are you going for a walk with?)</span><br><span class=\"red\">Proszę iść prosto, sklep jest na prawo.</span> <span class=\"en\">(Please go straight, the shop is on the right — ch.10)</span></div>\n<div class=\"ex\"><span class=\"red\">Czym jedziesz do Warszawy?</span> <span class=\"en\">(How are you getting to Warsaw?)</span><br><span class=\"red\">Jadę do Warszawy pociągiem.</span> <span class=\"en\">(I'm going to Warsaw by train.)</span><br><span class=\"red\">Jadę do Warszawy samochodem.</span> <span class=\"en\">(I'm going to Warsaw by car. samochód = car, 汽车)</span></div>\n<p class=\"note\">Czym? = \"by what?\" (instrumental of co) → answer in the instrumental: pociąg → pociąg<b>iem</b>, samochód → samochod<b>em</b>. do + genitive: Warszawa → do Warszaw<b>y</b>.</p>\n</div>",
+          "<div class=\"panel full\"><h3>Irregular -ść / -ć verbs — the pattern</h3>\n<p class=\"note\">The endings are regular — <b>-ę, -esz, -e, -emy, -ecie, -ą</b> — but the stem in front of them (the \"?\") has to be learned for each verb. Usually ja and oni/one share one stem, and ty/on/my/wy share another.</p>\n<div class=\"tblwrap\"><table class=\"nosay\"><tr><th>Verb</th><th>ja / oni</th><th>ty / on / my / wy</th><th>Endings</th></tr>\n<tr><td class=\"lbl\">iść</td><td>id-</td><td>idzi-</td><td>-ę, -esz, -e, -emy, -ecie, -ą</td></tr>\n<tr><td class=\"lbl\">jechać</td><td>jad-</td><td>jedzi-</td><td>-ę, -esz, -e, -emy, -ecie, -ą</td></tr>\n<tr><td class=\"lbl\">brać</td><td>bior-</td><td>bierz-</td><td>-ę, -esz, -e, -emy, -ecie, -ą</td></tr>\n<tr><td class=\"lbl\">nieść</td><td>nios-</td><td>niesi-</td><td>-ę, -esz, -e, -emy, -ecie, -ą</td></tr>\n<tr><td class=\"lbl\">móc</td><td>mog-</td><td>moż-</td><td>-ę, -esz, -e, -emy, -ecie, -ą</td></tr>\n<tr><td class=\"lbl\">pić</td><td>pij-</td><td>pij-</td><td>-ę, -esz, -e, -emy, -ecie, -ą</td></tr></table></div>\n<p class=\"note\">Don't mix these up with <b>jeść</b> (ch.14), which looks similar to iść but uses the -em type: jem, jesz, je, jemy, jecie, jedzą.</p>\n<div class=\"ex\">iść: ja idę, ty idziesz, on idzie, my idziemy, wy idziecie, oni idą<br>jeść: ja jem, ty jesz, on je, my jemy, wy jecie, oni jedzą</div>\n</div>",
+          "<div class=\"panel full\"><h3>brać, pić, nieść, móc</h3>\n<div class=\"tblwrap\"><table class=\"conj\"><tr><th></th><th>brać</th><th>pić</th><th>nieść</th><th>móc</th></tr>\n<tr><td class=\"lbl\">ja</td><td>bior<span class=\"red\">ę</span></td><td>pij<span class=\"red\">ę</span></td><td>nios<span class=\"red\">ę</span></td><td>mog<span class=\"red\">ę</span></td></tr>\n<tr><td class=\"lbl\">ty</td><td>bierz<span class=\"red\">esz</span></td><td>pij<span class=\"red\">esz</span></td><td>niesi<span class=\"red\">esz</span></td><td>moż<span class=\"red\">esz</span></td></tr>\n<tr><td class=\"lbl\">on/ona/ono</td><td>bierz<span class=\"red\">e</span></td><td>pij<span class=\"red\">e</span></td><td>niesi<span class=\"red\">e</span></td><td>moż<span class=\"red\">e</span></td></tr>\n<tr><td class=\"lbl\">my</td><td>bierz<span class=\"red\">emy</span></td><td>pij<span class=\"red\">emy</span></td><td>niesi<span class=\"red\">emy</span></td><td>moż<span class=\"red\">emy</span></td></tr>\n<tr><td class=\"lbl\">wy</td><td>bierz<span class=\"red\">ecie</span></td><td>pij<span class=\"red\">ecie</span></td><td>niesi<span class=\"red\">ecie</span></td><td>moż<span class=\"red\">ecie</span></td></tr>\n<tr><td class=\"lbl\">oni/one</td><td>bior<span class=\"red\">ą</span></td><td>pij<span class=\"red\">ą</span></td><td>nios<span class=\"red\">ą</span></td><td>mog<span class=\"red\">ą</span></td></tr></table></div>\n<p class=\"note\">brać = to take · pić = to drink · nieść = to carry · móc = can, to be able to. The slides spell the infinitive \"moc\"; it's <b>móc</b> with ó (moc without the accent is a noun meaning \"power\").</p>\n</div>",
+          "<div class=\"panel\"><h3>brać — to take</h3>\n<p class=\"note\">拿…… — the meaning depends on the noun that follows.</p>\n<div class=\"ex\">我吃/用药，因为我生病了。<br><span class=\"red\">Biorę leki, bo jestem chora.</span> <span class=\"en\">(I'm taking medicine because I'm ill.)</span></div>\n<p class=\"note\">leki = medicine (药) · bo = because (因为) · chory / chora = ill (m. / f.)</p>\n<div class=\"ex\">我通常在早上/晚上洗澡。<br><span class=\"red\">Zwykle rano biorę prysznic.</span> <span class=\"en\">(I usually shower in the morning.)</span><br><span class=\"red\">Zwykle biorę prysznic wieczorem.</span> <span class=\"en\">(I usually shower in the evening.)</span></div>\n<p class=\"note\">zwykle = usually · brać prysznic = to take a shower · rano = in the morning · wieczorem = in the evening</p>\n</div>",
+          "<div class=\"panel\"><h3>pić — to drink</h3>\n<div class=\"ex\">我喝橙汁。<br><span class=\"red\">Piję sok pomarańczowy.</span> <span class=\"en\">(I drink orange juice.)</span><br>你喝草莓汁。<br><span class=\"red\">Pijesz sok truskawkowy.</span> <span class=\"en\">(You drink strawberry juice.)</span></div>\n<p class=\"note\">sok = juice · pomarańcza (orange) → sok pomarańczowy · truskawka (strawberry) → sok truskawkowy. The adjective is made from the fruit with <b>-owy</b>. sok is masc. inanimate, so the accusative doesn't change.</p>\n</div>",
+          "<div class=\"panel\"><h3>nieść — to carry</h3>\n<p class=\"note\">携带，带，搬运，提，端</p>\n<div class=\"ex\">她提着沉重的手提袋。<br><span class=\"red\">Ona niesie ciężką torbę.</span> <span class=\"en\">(She's carrying a heavy bag.)</span></div>\n<p class=\"note\">ciężki = heavy (沉重的) · torba = bag (袋子、手提袋) → accusative ciężk<b>ą</b> torb<b>ę</b></p>\n<div class=\"ex\"><span class=\"red\">nieść kogoś na barana</span> <span class=\"en\">(to give someone a piggyback ride)</span><br><span class=\"red\">Tata niesie córkę na barana.</span> <span class=\"en\">(Dad is carrying his daughter piggyback.)</span></div>\n<p class=\"note\">kogoś = someone (某人) · na barana = piggyback (背着). The second sentence is an extra example, not on the slide.</p>\n</div>",
+          "<div class=\"panel\"><h3>móc — can, may (能，可以)</h3>\n<div class=\"ex\">我(们)能拍照吗？<br><span class=\"red\">Czy mogę zrobić zdjęcie?</span> <span class=\"en\">(Can I take a photo?)</span><br><span class=\"red\">Czy możemy zrobić zdjęcie?</span> <span class=\"en\">(Can we take a photo?)</span></div>\n<p class=\"note\">zrobić zdjęcie = to take a photo (拍照). móc + infinitive, like lubić + infinitive (ch.12).</p>\n<div class=\"ex\">A: Czy mogę zrobić zdjęcie? <span class=\"en\">(我能拍照吗？)</span><br>B: <span class=\"red\">Tak, możesz zrobić zdjęcie.</span> <span class=\"en\">(可以，你可以拍照。)</span><br>B: <span class=\"red\">Nie, nie możesz zrobić zdjęcia.</span> <span class=\"en\">(不行，你不能拍照。)</span></div>\n<p class=\"note\">The slide has \"Nie, nie możesz zrobić zdjęcie\". After a negation the object goes into the genitive (as with nie znam kraju in ch.14), so it should be <b>zdjęcia</b>.</p>\n</div>",
+          "<div class=\"panel full\"><h3>Czy — three uses</h3>\n<div class=\"tblwrap\"><table><tr><th>Use</th><th>Polish</th><th>English</th><th>中文</th></tr>\n<tr><td class=\"lbl\">(1) yes/no question</td><td>Ona lubi kawę. → <span class=\"red\">Czy</span> ona lubi kawę?</td><td><span class=\"en\">She likes coffee. → Does she like coffee?</span></td><td>她喜欢咖啡。→ 她喜欢咖啡吗？</td></tr>\n<tr><td class=\"lbl\">(2) \"or\" in a question</td><td>Lubisz kawę <span class=\"red\">czy</span> herbatę?</td><td><span class=\"en\">Do you like coffee or tea?</span></td><td>你喜欢咖啡，还是茶？</td></tr>\n<tr><td class=\"lbl\">(3) \"if / whether\" clause</td><td>Nie wiem, <span class=\"red\">czy</span> lubisz kawę.</td><td><span class=\"en\">I don't know whether you like coffee.</span></td><td>我不知道你是否喜欢咖啡。</td></tr></table></div>\n<div class=\"ex\">Czy mogę zrobić zdjęcie?<br><span class=\"red\">Czy ona lubi kawę?</span> — Tak. / Nie.<br><span class=\"red\">Lubisz kawę czy herbatę?</span><br><span class=\"red\">Nie wiem, czy lubisz kawę.</span></div>\n<p class=\"note\">(1) czy at the start turns a statement into a yes/no question (like English \"Does…?\"), answered with Tak / Nie. (3) The slide translates this as 「如果」, but here czy means \"whether\" (是否), not \"if (condition)\" — for a condition Polish uses <i>jeśli</i>.</p>\n</div>"
+        ],
+        "vocab": [
+          {
+            "category": "Core words",
+            "items": [
+              {
+                "pl": "czy",
+                "en": "question word / or / whether"
+              },
+              {
+                "pl": "Czy mogę…?",
+                "en": "Can I…?"
+              },
+              {
+                "pl": "tak / nie",
+                "en": "yes / no"
+              },
+              {
+                "pl": "bo",
+                "en": "because"
+              },
+              {
+                "pl": "zwykle",
+                "en": "usually"
+              },
+              {
+                "pl": "kogoś",
+                "en": "someone (acc.)"
+              }
+            ]
+          },
+          {
+            "category": "Verbs",
+            "items": [
+              {
+                "pl": "iść",
+                "en": "to go (on foot)"
+              },
+              {
+                "pl": "jechać",
+                "en": "to go (by vehicle)"
+              },
+              {
+                "pl": "iść na spacer",
+                "en": "to go for a walk"
+              },
+              {
+                "pl": "brać",
+                "en": "to take"
+              },
+              {
+                "pl": "brać prysznic",
+                "en": "to take a shower"
+              },
+              {
+                "pl": "pić",
+                "en": "to drink"
+              },
+              {
+                "pl": "nieść",
+                "en": "to carry"
+              },
+              {
+                "pl": "nieść kogoś na barana",
+                "en": "to give someone a piggyback"
+              },
+              {
+                "pl": "móc",
+                "en": "can, to be able to"
+              },
+              {
+                "pl": "zrobić zdjęcie",
+                "en": "to take a photo"
+              }
+            ]
+          },
+          {
+            "category": "Nouns",
+            "items": [
+              {
+                "pl": "spacer",
+                "en": "walk, stroll"
+              },
+              {
+                "pl": "samochód",
+                "en": "car (instr. samochodem)"
+              },
+              {
+                "pl": "pociąg",
+                "en": "train (instr. pociągiem)"
+              },
+              {
+                "pl": "Warszawa",
+                "en": "Warsaw (do Warszawy)"
+              },
+              {
+                "pl": "leki",
+                "en": "medicine"
+              },
+              {
+                "pl": "prysznic",
+                "en": "shower"
+              },
+              {
+                "pl": "sok",
+                "en": "juice"
+              },
+              {
+                "pl": "pomarańcza",
+                "en": "orange"
+              },
+              {
+                "pl": "truskawka",
+                "en": "strawberry"
+              },
+              {
+                "pl": "torba",
+                "en": "bag"
+              },
+              {
+                "pl": "zdjęcie",
+                "en": "photo"
+              },
+              {
+                "pl": "kawa / herbata",
+                "en": "coffee / tea"
+              }
+            ]
+          },
+          {
+            "category": "Adjectives & adverbs",
+            "items": [
+              {
+                "pl": "chory / chora",
+                "en": "ill (m. / f.)"
+              },
+              {
+                "pl": "ciężki",
+                "en": "heavy"
+              },
+              {
+                "pl": "sok pomarańczowy",
+                "en": "orange juice"
+              },
+              {
+                "pl": "sok truskawkowy",
+                "en": "strawberry juice"
+              },
+              {
+                "pl": "rano",
+                "en": "in the morning"
+              },
+              {
+                "pl": "wieczorem",
+                "en": "in the evening"
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 };
