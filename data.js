@@ -2068,6 +2068,252 @@ const CONTENT = {
           }
         ]
       }
+    },
+    {
+      "number": 17,
+      "title": "Jakie masz plany?",
+      "subtitle": "What are your plans?",
+      "sections": {
+        "grammar": [
+          "<div class=\"panel\"><h3>Jakie masz plany? — breaking down the question</h3>\n<div class=\"ex\"><span class=\"red\">Jakie masz plany?</span> <span class=\"en\">(What plans do you have? 你有什么计划？)</span></div>\n<p class=\"note\"><b>plan</b> = plan (计划) → <b>plany</b> = plural; here it's the accusative plural, which looks the same as the nominative plural for things.<br><b>masz</b> = you have — ty form of <b>mieć</b>. mieć is transitive, so its object goes into the accusative (宾格).<br><b>jakie</b> = what kind of — the plural form of jaki / jaka / jakie (ch.13), agreeing with plany.</p>\n<div class=\"ex\"><span class=\"red\">Jakie masz plany na weekend?</span> <span class=\"en\">(What are your plans for the weekend?)</span><br><span class=\"red\">W sobotę idę do kina.</span> <span class=\"en\">(On Saturday I'm going to the cinema.)</span></div>\n<p class=\"note\">The second box is an extra example, not on the slides. na weekend = for the weekend.</p>\n</div>",
+          "<div class=\"panel full\"><h3>Days of the week + w (on Monday…)</h3>\n<div class=\"tblwrap\"><table><tr><th></th><th>Day</th><th>Gender</th><th>on…</th><th>中文</th><th>English</th></tr>\n<tr><td class=\"speak\"><button type=\"button\" class=\"speak-btn\" data-speak=\"poniedziałek, w poniedziałek\" aria-label=\"Play poniedziałek\">🔊</button></td><td>poniedziałek</td><td>m.</td><td>w poniedziałek<span class=\"red\"></span></td><td>在星期一</td><td><span class=\"en\">on Monday</span></td></tr>\n<tr><td class=\"speak\"><button type=\"button\" class=\"speak-btn\" data-speak=\"wtorek, we wtorek\" aria-label=\"Play wtorek\">🔊</button></td><td>wtorek</td><td>m.</td><td><span class=\"red\">we</span> wtorek<span class=\"red\"></span></td><td>在星期二</td><td><span class=\"en\">on Tuesday</span></td></tr>\n<tr><td class=\"speak\"><button type=\"button\" class=\"speak-btn\" data-speak=\"środa, w środę\" aria-label=\"Play środa\">🔊</button></td><td>środa</td><td>f.</td><td>w środ<span class=\"red\">ę</span></td><td>在星期三</td><td><span class=\"en\">on Wednesday</span></td></tr>\n<tr><td class=\"speak\"><button type=\"button\" class=\"speak-btn\" data-speak=\"czwartek, w czwartek\" aria-label=\"Play czwartek\">🔊</button></td><td>czwartek</td><td>m.</td><td>w czwartek<span class=\"red\"></span></td><td>在星期四</td><td><span class=\"en\">on Thursday</span></td></tr>\n<tr><td class=\"speak\"><button type=\"button\" class=\"speak-btn\" data-speak=\"piątek, w piątek\" aria-label=\"Play piątek\">🔊</button></td><td>piątek</td><td>m.</td><td>w piątek<span class=\"red\"></span></td><td>在星期五</td><td><span class=\"en\">on Friday</span></td></tr>\n<tr><td class=\"speak\"><button type=\"button\" class=\"speak-btn\" data-speak=\"sobota, w sobotę\" aria-label=\"Play sobota\">🔊</button></td><td>sobota</td><td>f.</td><td>w sobot<span class=\"red\">ę</span></td><td>在星期六</td><td><span class=\"en\">on Saturday</span></td></tr>\n<tr><td class=\"speak\"><button type=\"button\" class=\"speak-btn\" data-speak=\"niedziela, w niedzielę\" aria-label=\"Play niedziela\">🔊</button></td><td>niedziela</td><td>f.</td><td>w niedziel<span class=\"red\">ę</span></td><td>在星期天</td><td><span class=\"en\">on Sunday</span></td></tr>\n<tr><td class=\"speak\"><button type=\"button\" class=\"speak-btn\" data-speak=\"weekend, w weekend\" aria-label=\"Play weekend\">🔊</button></td><td>weekend</td><td>m.</td><td>w weekend<span class=\"red\"></span></td><td>在周末</td><td><span class=\"en\">on weekend</span></td></tr></table></div>\n<p class=\"note\"><b>w + day</b> takes the <b>accusative</b> (not the locative like w + place in ch.16): masculine days stay the same (inanimate), feminine days change -a → <b>-ę</b> (środa → w środę). <b>we</b> wtorek: w becomes we before another w, just like z → ze in ze mną. tydzień = week (星期, 一周).</p>\n</div>",
+          "<div class=\"panel full\"><h3>Times of day (一天中的时间)</h3>\n<div class=\"tblwrap\"><table><tr><th></th><th>Polish</th><th>中文</th><th>English</th><th>Grammar</th></tr>\n<tr><td class=\"speak\"><button type=\"button\" class=\"speak-btn\" data-speak=\"rano\" aria-label=\"Play rano\">🔊</button></td><td>rano</td><td>在早上</td><td><span class=\"en\">in the morning</span></td><td><span class=\"en\">rano (n.) — same word</span></td></tr>\n<tr><td class=\"speak\"><button type=\"button\" class=\"speak-btn\" data-speak=\"przed południem\" aria-label=\"Play przed południem\">🔊</button></td><td>przed południem</td><td>在上午（12点前）</td><td><span class=\"en\">before noon</span></td><td><span class=\"en\">przed + instrumental</span></td></tr>\n<tr><td class=\"speak\"><button type=\"button\" class=\"speak-btn\" data-speak=\"w południe\" aria-label=\"Play w południe\">🔊</button></td><td>w południe</td><td>在中午（12点）</td><td><span class=\"en\">at noon</span></td><td><span class=\"en\">w + accusative</span></td></tr>\n<tr><td class=\"speak\"><button type=\"button\" class=\"speak-btn\" data-speak=\"po południu\" aria-label=\"Play po południu\">🔊</button></td><td>po południu</td><td>在下午（12点后）</td><td><span class=\"en\">in the afternoon</span></td><td><span class=\"en\">po + locative</span></td></tr>\n<tr><td class=\"speak\"><button type=\"button\" class=\"speak-btn\" data-speak=\"wieczorem\" aria-label=\"Play wieczorem\">🔊</button></td><td>wieczorem</td><td>在晚上</td><td><span class=\"en\">in the evening</span></td><td><span class=\"en\">wieczór → instrumental</span></td></tr></table></div>\n<p class=\"note\">Nouns: rano (morning, 早上) · południe (noon, 中午) · wieczór (evening, 晚上). Just learn the five expressions as set phrases for now.</p>\n<div class=\"ex\">w poniedziałek rano <span class=\"en\">(on Monday morning)</span><br>we wtorek wieczorem <span class=\"en\">(on Tuesday evening)</span><br>w środę w południe <span class=\"en\">(on Wednesday at noon)</span><br>w piątek przed południem <span class=\"en\">(on Friday before noon)</span><br>w czwartek po południu <span class=\"en\">(on Thursday afternoon)</span></div>\n</div>",
+          "<div class=\"panel full\"><h3>One-time vs. habitual: iść / chodzić, jechać / jeździć (一次性和常规性)</h3>\n<div class=\"tblwrap\"><table class=\"conj\"><tr><th></th><th>iść (一次性)</th><th>chodzić (常规性)</th><th>jechać (一次性)</th><th>jeździć (常规性)</th></tr>\n<tr><td class=\"lbl\">ja</td><td>id<span class=\"red\">ę</span></td><td>chodz<span class=\"red\">ę</span></td><td>jad<span class=\"red\">ę</span></td><td>jeżdż<span class=\"red\">ę</span></td></tr>\n<tr><td class=\"lbl\">ty</td><td>idzi<span class=\"red\">esz</span></td><td>chodz<span class=\"red\">isz</span></td><td>jedzi<span class=\"red\">esz</span></td><td>jeźdz<span class=\"red\">isz</span></td></tr>\n<tr><td class=\"lbl\">on/ona/ono</td><td>idzi<span class=\"red\">e</span></td><td>chodz<span class=\"red\">i</span></td><td>jedzi<span class=\"red\">e</span></td><td>jeźdz<span class=\"red\">i</span></td></tr>\n<tr><td class=\"lbl\">my</td><td>idzi<span class=\"red\">emy</span></td><td>chodz<span class=\"red\">imy</span></td><td>jedzi<span class=\"red\">emy</span></td><td>jeźdz<span class=\"red\">imy</span></td></tr>\n<tr><td class=\"lbl\">wy</td><td>idzi<span class=\"red\">ecie</span></td><td>chodz<span class=\"red\">icie</span></td><td>jedzi<span class=\"red\">ecie</span></td><td>jeźdz<span class=\"red\">icie</span></td></tr>\n<tr><td class=\"lbl\">oni/one</td><td>id<span class=\"red\">ą</span></td><td>chodz<span class=\"red\">ą</span></td><td>jad<span class=\"red\">ą</span></td><td>jeżdż<span class=\"red\">ą</span></td></tr></table></div>\n<div class=\"tblwrap\"><table class=\"nosay\"><tr><th></th><th>One trip — now or planned</th><th>Habit, repeated, in general</th></tr>\n<tr><td class=\"lbl\">on foot</td><td>iść — Dzisiaj idę do kina.</td><td>chodzić — Często chodzę do kina.</td></tr>\n<tr><td class=\"lbl\">by vehicle</td><td>jechać — Jutro jadę do Krakowa.</td><td>jeździć — Codziennie jeżdżę autobusem.</td></tr></table></div>\n<p class=\"note\">iść / jechać = one specific trip, in one direction, happening now or planned (一次性). chodzić / jeździć = going regularly or as a habit (常规性) — they go together with zwykle, często, codziennie, zawsze. chodzić and jeździć are regular group-2 verbs (-ić) with a consonant change in ja/oni: dzi → dz (chodzę), ździ → żdż (jeżdżę). The sentences in this small table are extra examples, not on the slides.</p>\n</div>",
+          "<div class=\"panel full\"><h3>When & how often (时间和频率)</h3>\n<div class=\"tblwrap\"><table><tr><th></th><th>Polish</th><th>中文</th><th>English</th></tr>\n<tr><td class=\"speak\"><button type=\"button\" class=\"speak-btn\" data-speak=\"dzisiaj\" aria-label=\"Play dzisiaj\">🔊</button></td><td>dzisiaj</td><td>今天</td><td><span class=\"en\">today</span></td></tr>\n<tr><td class=\"speak\"><button type=\"button\" class=\"speak-btn\" data-speak=\"jutro\" aria-label=\"Play jutro\">🔊</button></td><td>jutro</td><td>明天</td><td><span class=\"en\">tomorrow</span></td></tr>\n<tr><td class=\"speak\"><button type=\"button\" class=\"speak-btn\" data-speak=\"pojutrze\" aria-label=\"Play pojutrze\">🔊</button></td><td>pojutrze</td><td>后天</td><td><span class=\"en\">the day after tomorrow</span></td></tr>\n<tr><td class=\"speak\"><button type=\"button\" class=\"speak-btn\" data-speak=\"zwykle, zazwyczaj\" aria-label=\"Play zwykle / zazwyczaj\">🔊</button></td><td>zwykle / zazwyczaj</td><td>通常</td><td><span class=\"en\">usually</span></td></tr>\n<tr><td class=\"speak\"><button type=\"button\" class=\"speak-btn\" data-speak=\"często\" aria-label=\"Play często\">🔊</button></td><td>często</td><td>常常</td><td><span class=\"en\">often</span></td></tr>\n<tr><td class=\"speak\"><button type=\"button\" class=\"speak-btn\" data-speak=\"codziennie\" aria-label=\"Play codziennie\">🔊</button></td><td>codziennie</td><td>每天</td><td><span class=\"en\">every day</span></td></tr>\n<tr><td class=\"speak\"><button type=\"button\" class=\"speak-btn\" data-speak=\"zawsze\" aria-label=\"Play zawsze\">🔊</button></td><td>zawsze</td><td>总是</td><td><span class=\"en\">always</span></td></tr>\n<tr><td class=\"speak\"><button type=\"button\" class=\"speak-btn\" data-speak=\"rzadko\" aria-label=\"Play rzadko\">🔊</button></td><td>rzadko</td><td>很少</td><td><span class=\"en\">rarely</span></td></tr>\n<tr><td class=\"speak\"><button type=\"button\" class=\"speak-btn\" data-speak=\"nigdy nie\" aria-label=\"Play nigdy nie\">🔊</button></td><td>nigdy nie</td><td>从来不</td><td><span class=\"en\">never</span></td></tr></table></div>\n<p class=\"note\"><b>zawsze</b> = always (总是) — the slide's 「通常是」 is misleading; 通常 is zwykle/zazwyczaj. <b>nigdy</b> always needs <b>nie</b> before the verb: Nigdy nie jem mięsa. (double negation, 双重否定).</p>\n<div class=\"ex\"><span class=\"red\">Dzisiaj jest poniedziałek. W poniedziałek zazwyczaj chodzę do pracy.</span> <span class=\"en\">(Today is Monday. On Mondays I usually go to work.)</span><br><span class=\"red\">Pojutrze idę na urodziny kolegi.</span> <span class=\"en\">(The day after tomorrow I'm going to a friend's birthday party.)</span><br><span class=\"red\">We wtorek po pracy Tomek lubi chodzić do kina.</span> <span class=\"en\">(On Tuesdays after work Tomek likes going to the cinema.)</span><br><span class=\"red\">Oni codziennie chodzą na siłownię.</span> <span class=\"en\">(They go to the gym every day.)</span></div>\n<p class=\"note\">do pracy, do kina = do + genitive (praca → pracy, kino → kina) · na urodziny, na siłownię = na + accusative (going to an event / a place) · kolegi = genitive of kolega (\"a friend's\") · po pracy = after work. Note how habits use chodzić and the one-off birthday party uses iść.</p>\n<div class=\"ex\">练习：星期天我（通常）在早上/晚上洗澡。 <span class=\"en\">(brać prysznic = to take a shower, ch.15)</span><br><span class=\"red\">W niedzielę rano (zwykle) biorę prysznic.</span><br><span class=\"red\">W niedzielę (zazwyczaj) biorę prysznic wieczorem.</span></div>\n</div>",
+          "<div class=\"panel full\"><h3>Practice — a week of plans (练习)</h3>\n<div class=\"ex\"><span class=\"red\">W poniedziałek rano</span> Asia <span class=\"red\">jedzie pociągiem</span> do Poznania.<br>Jej mama <span class=\"red\">idzie na zakupy</span> we wtorek po południu.<br><span class=\"red\">W środę wieczorem</span> Ola <span class=\"red\">spotyka się</span> ze znajomym.<br><span class=\"red\">W czwartek po południu</span> uczę się gotować z <span class=\"red\">moim tatą</span>.<br>Zawsze <span class=\"red\">jeżdżę</span> do teatru autobusem, ale dzisiaj nie <span class=\"red\">jadę</span>.<br>W weekend Asia z Olą <span class=\"red\">jadą rowerem</span> do lasu.</div>\n<div class=\"tblwrap\"><table class=\"nosay\"><tr><th></th><th>English</th><th>Why this form</th></tr>\n<tr><td class=\"lbl\">(1)</td><td><span class=\"en\">On Monday morning Asia is going to Poznań by train.</span></td><td><span class=\"en\">one specific trip by train → jechać</span></td></tr>\n<tr><td class=\"lbl\">(2)</td><td><span class=\"en\">Her mum is going shopping on Tuesday afternoon.</span></td><td><span class=\"en\">one specific trip on foot → iść</span></td></tr>\n<tr><td class=\"lbl\">(3)</td><td><span class=\"en\">On Wednesday evening Ola is meeting a friend.</span></td><td><span class=\"en\">spotykać się z + instr. = to meet up with</span></td></tr>\n<tr><td class=\"lbl\">(4)</td><td><span class=\"en\">On Thursday afternoon I'm learning to cook with my dad.</span></td><td><span class=\"en\">z + instrumental (ch.9)</span></td></tr>\n<tr><td class=\"lbl\">(5)</td><td><span class=\"en\">I always go to the theatre by bus, but today I'm not going.</span></td><td><span class=\"en\">zawsze = habit → jeździć; dzisiaj = this one time → jechać</span></td></tr>\n<tr><td class=\"lbl\">(6)</td><td><span class=\"en\">At the weekend Asia and Ola are cycling to the forest.</span></td><td><span class=\"en\">this weekend, one trip → jechać; Asia z Olą = they → jadą</span></td></tr></table></div>\n<p class=\"note\">Poznań → do Poznania · las (forest) → do lasu (do + genitive) · autobus → autobusem, rower → rowerem (instrumental = by means of) · ze znajomym = with a friend (z + instr.) · iść na zakupy = to go shopping.</p>\n</div>"
+        ],
+        "vocab": [
+          {
+            "category": "Core words",
+            "items": [
+              {
+                "pl": "Jakie masz plany?",
+                "en": "What are your plans?"
+              },
+              {
+                "pl": "plan / plany",
+                "en": "plan / plans"
+              },
+              {
+                "pl": "mieć",
+                "en": "to have"
+              },
+              {
+                "pl": "tydzień",
+                "en": "week"
+              },
+              {
+                "pl": "weekend",
+                "en": "weekend"
+              }
+            ]
+          },
+          {
+            "category": "Days of the week",
+            "items": [
+              {
+                "pl": "poniedziałek",
+                "en": "Monday",
+                "g": "m."
+              },
+              {
+                "pl": "wtorek",
+                "en": "Tuesday",
+                "g": "m."
+              },
+              {
+                "pl": "środa",
+                "en": "Wednesday",
+                "g": "f."
+              },
+              {
+                "pl": "czwartek",
+                "en": "Thursday",
+                "g": "m."
+              },
+              {
+                "pl": "piątek",
+                "en": "Friday",
+                "g": "m."
+              },
+              {
+                "pl": "sobota",
+                "en": "Saturday",
+                "g": "f."
+              },
+              {
+                "pl": "niedziela",
+                "en": "Sunday",
+                "g": "f."
+              },
+              {
+                "pl": "w poniedziałek",
+                "en": "on Monday"
+              },
+              {
+                "pl": "we wtorek",
+                "en": "on Tuesday"
+              },
+              {
+                "pl": "w środę",
+                "en": "on Wednesday"
+              },
+              {
+                "pl": "w sobotę",
+                "en": "on Saturday"
+              },
+              {
+                "pl": "w niedzielę",
+                "en": "on Sunday"
+              }
+            ]
+          },
+          {
+            "category": "Times of day",
+            "items": [
+              {
+                "pl": "rano",
+                "en": "(in the) morning"
+              },
+              {
+                "pl": "przed południem",
+                "en": "before noon"
+              },
+              {
+                "pl": "południe",
+                "en": "noon"
+              },
+              {
+                "pl": "w południe",
+                "en": "at noon"
+              },
+              {
+                "pl": "po południu",
+                "en": "in the afternoon"
+              },
+              {
+                "pl": "wieczór",
+                "en": "evening"
+              },
+              {
+                "pl": "wieczorem",
+                "en": "in the evening"
+              }
+            ]
+          },
+          {
+            "category": "When & how often",
+            "items": [
+              {
+                "pl": "dzisiaj",
+                "en": "today"
+              },
+              {
+                "pl": "jutro",
+                "en": "tomorrow"
+              },
+              {
+                "pl": "pojutrze",
+                "en": "the day after tomorrow"
+              },
+              {
+                "pl": "zwykle",
+                "en": "usually"
+              },
+              {
+                "pl": "zazwyczaj",
+                "en": "usually"
+              },
+              {
+                "pl": "często",
+                "en": "often"
+              },
+              {
+                "pl": "codziennie",
+                "en": "every day"
+              },
+              {
+                "pl": "zawsze",
+                "en": "always"
+              },
+              {
+                "pl": "rzadko",
+                "en": "rarely"
+              },
+              {
+                "pl": "nigdy nie",
+                "en": "never"
+              }
+            ]
+          },
+          {
+            "category": "Verbs",
+            "items": [
+              {
+                "pl": "chodzić",
+                "en": "to go on foot (regularly)"
+              },
+              {
+                "pl": "jeździć",
+                "en": "to go by vehicle (regularly)"
+              },
+              {
+                "pl": "spotykać się z",
+                "en": "to meet up with"
+              },
+              {
+                "pl": "iść na zakupy",
+                "en": "to go shopping"
+              }
+            ]
+          },
+          {
+            "category": "Other words",
+            "items": [
+              {
+                "pl": "praca",
+                "en": "work (do pracy, po pracy)"
+              },
+              {
+                "pl": "urodziny",
+                "en": "birthday (party)"
+              },
+              {
+                "pl": "kolega",
+                "en": "friend, colleague (m.)"
+              },
+              {
+                "pl": "siłownia",
+                "en": "gym"
+              },
+              {
+                "pl": "zakupy",
+                "en": "shopping"
+              },
+              {
+                "pl": "znajomy",
+                "en": "acquaintance, friend"
+              },
+              {
+                "pl": "autobus",
+                "en": "bus"
+              },
+              {
+                "pl": "rower",
+                "en": "bicycle"
+              },
+              {
+                "pl": "las",
+                "en": "forest"
+              },
+              {
+                "pl": "Poznań",
+                "en": "Poznań (city)"
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 };
